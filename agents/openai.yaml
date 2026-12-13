@@ -1,0 +1,7 @@
+# Optional Codex desktop metadata. Safe to delete.
+interface:
+  display_name: "视频钩子体检"
+  short_description: "四项打分 + 唯一最大短板 + 问题→解决方案表"
+  default_prompt: "用 video-hook-audit 分析这条视频，按四项打分并给出问题与解决方案表。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,231 @@
+{
+  "source": "F:/AI相关/龙人/skill/video-hook-audit/examples/story-picturebook-share.transcript.jsonl",
+  "jargon_terms": 19,
+  "cue_count": 7,
+  "duration_s": 40.736,
+  "mean_score_cn": 11.86,
+  "rows": [
+    {
+      "cue": 1,
+      "start": "00:00:00,000",
+      "end": "00:00:07,566",
+      "start_s": 0.0,
+      "end_s": 7.566,
+      "duration_s": 7.566,
+      "text": "这两天做了一个双语故事绘本skill，给名字或者简介都行，分镜和角色图自己拆。",
+      "chars": 39,
+      "raw": 5.0,
+      "score_cn": 12.82,
+      "jargon": 5,
+      "decision": 0,
+      "proper": 0,
+      "numbers": 0,
+      "openers_ads": 0,
+      "reused_upstream": false,
+      "turn_marker": false,
+      "question": false,
+      "cta_markers": [
+        "简介"
+      ],
+      "first_person": true
+    },
+    {
+      "cue": 2,
+      "start": "00:00:07,639",
+      "end": "00:00:13,606",
+      "start_s": 7.639,
+      "end_s": 13.606,
+      "duration_s": 5.967,
+      "text": "比如你和它说，《小红帽》，它先上网查，把情节核对一遍再动笔。",
+      "chars": 30,
+      "raw": 4.0,
+      "score_cn": 13.33,
+      "jargon": 4,
+      "decision": 0,
+      "proper": 0,
+      "numbers": 0,
+      "openers_ads": 0,
+      "reused_upstream": false,
+      "turn_marker": false,
+      "question": false,
+      "cta_markers": [],
+      "first_person": false
+    },
+    {
+      "cue": 3,
+      "start": "00:00:13,699",
+      "end": "00:00:22,166",
+      "start_s": 13.699,
+      "end_s": 22.166,
+      "duration_s": 8.467,
+      "text": "如果不是已有的故事，比如你说「怕黑的小熊去找萤火虫」，它就守住你的人和结局，把中间补圆。",
+      "chars": 44,
+      "raw": 1.0,
+      "score_cn": 2.27,
+      "jargon": 1,
+      "decision": 0,
+      "proper": 0,
+      "numbers": 0,
+      "openers_ads": 0,
+      "reused_upstream": false,
+      "turn_marker": false,
+      "question": false,
+      "cta_markers": [],
+      "first_person": false
+    },
+    {
+      "cue": 4,
+      "start": "00:00:22,260",
+      "end": "00:00:25,726",
+      "start_s": 22.26,
+      "end_s": 25.726,
+      "duration_s": 3.466,
+      "text": "以小红帽为例，它帮你自动定妆和分镜。",
+      "chars": 18,
+      "raw": 3.0,
+      "score_cn": 16.67,
+      "jargon": 3,
+      "decision": 0,
+      "proper": 0,
+      "numbers": 0,
+      "openers_ads": 0,
+      "reused_upstream": false,
+      "turn_marker": false,
+      "question": false,
+      "cta_markers": [],
+      "first_person": false
+    },
+    {
+      "cue": 5,
+      "start": "00:00:25,820",
+      "end": "00:00:31,386",
+      "start_s": 25.82,
+      "end_s": 31.386,
+      "duration_s": 5.566,
+      "text": "你可以选择免费的绘本生成，也可以选择付费的key做视频。",
+      "chars": 28,
+      "raw": 7.0,
+      "score_cn": 25.0,
+      "jargon": 5,
+      "decision": 2,
+      "proper": 0,
+      "numbers": 0,
+      "openers_ads": 0,
+      "reused_upstream": false,
+      "turn_marker": false,
+      "question": false,
+      "cta_markers": [],
+      "first_person": false
+    },
+    {
+      "cue": 6,
+      "start": "00:00:31,460",
+      "end": "00:00:34,093",
+      "start_s": 31.46,
+      "end_s": 34.093,
+      "duration_s": 2.633,
+      "text": "看一下实际生成效果。",
+      "chars": 10,
+      "raw": 0.0,
+      "score_cn": 0.0,
+      "jargon": 0,
+      "decision": 0,
+      "proper": 0,
+      "numbers": 0,
+      "openers_ads": 0,
+      "reused_upstream": false,
+      "turn_marker": false,
+      "question": false,
+      "cta_markers": [],
+      "first_person": false
+    },
+    {
+      "cue": 7,
+      "start": "00:00:34,170",
+      "end": "00:00:40,736",
+      "start_s": 34.17,
+      "end_s": 40.736,
+      "duration_s": 6.566,
+      "text": "这个skill可以让你一句话出故事绘本，需要的评论区留言绘本。",
+      "chars": 31,
+      "raw": 4.0,
+      "score_cn": 12.9,
+      "jargon": 4,
+      "decision": 0,
+      "proper": 0,
+      "numbers": 0,
+      "openers_ads": 0,
+      "reused_upstream": false,
+      "turn_marker": false,
+      "question": false,
+      "cta_markers": [
+        "留言",
+        "评论区"
+      ],
+      "first_person": false
+    }
+  ],
+  "anchors": {
+    "opening": {
+      "cue_ids": [
+        1
+      ],
+      "max_score_cn": 12.82,
+      "decision_verbs": 0,
+      "jargon_hits": 5
+    },
+    "middle": {
+      "cue_ids": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mean_score_cn": 11.45
+    },
+    "closing": {
+      "cue_id": 7,
+      "text": "这个skill可以让你一句话出故事绘本，需要的评论区留言绘本。",
+      "score_cn": 12.9,
+      "cta_markers": [
+        "留言",
+        "评论区"
+      ]
+    },
+    "thin": {
+      "cue_id": 3,
+      "start": "00:00:13,699",
+      "end": "00:00:22,166",
+      "duration_s": 8.467,
+      "score_cn": 2.27,
+      "ratio_to_mean": 0.19,
+      "turn_marker": false,
+      "question": false,
+      "is_mid_hole": true
+    },
+    "min_density": {
+      "cue_id": 6,
+      "text": "看一下实际生成效果。",
+      "score_cn": 0.0
+    }
+  },
+  "flags": {
+    "mid_density_hole": [
+      3
+    ],
+    "no_question_anywhere": true,
+    "no_decision_verbs_in_first_half": true,
+    "zero_signal_cues": [
+      6
+    ],
+    "cta_marker_cues": [
+      1,
+      7
+    ],
+    "first_person_cues": [
+      1
+    ]
+  },
+  "note": "信号层只报事实；四项分数由评分者按 scoring-rubric.md 判定，总分与短板由 score.py 机械裁决。"
+}
